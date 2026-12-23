@@ -4,6 +4,9 @@ Newest first. Each entry says what changed and why.
 
 | Date | Change | Why |
 | --- | --- | --- |
+| 23 Dec 2026 | METHOD.md gets a guide for finding builders whose work is private, with first-call questions. From [@AngeloGTM24](https://github.com/AngeloGTM24) in [#3](https://github.com/kith-contact/gtm-engineer-ranking/pull/3) | 577 profiles had no role descriptions, and a lot of real building never shows up in public |
+| 23 Dec 2026 | scoring.py reads Jev Playground exports directly and stops on a missing or invalid answer. From [@AngeloGTM24](https://github.com/AngeloGTM24) in [#2](https://github.com/kith-contact/gtm-engineer-ranking/pull/2) | A Jev export scored 0.0 because the script counted every missing answer as 0 |
+| 23 Dec 2026 | Contribution points added: 2 for each merged pull request that changes a question, the scoring or the method, up to 4. They apply from the next full re-rank | A merged fix to this method is public proof of building, and it should count |
 | 18 Dec 2026 | README and METHOD.md now say up front that much of the structure is built on Clay’s hiring guide and its attachments | Credit where the method came from, at the top where people read it |
 | 18 Dec 2026 | Sources added to METHOD.md, and the Rippling and Intercom reasons now name who said them. Question 59’s reason reworded to match the quote | The reasons quoted companies with no link, and the ramp time quote covers anyone without a GTM background, software engineers included |
 | 18 Dec 2026 | Method published here | So anyone can check it and suggest improvements |

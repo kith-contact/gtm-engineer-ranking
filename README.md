@@ -28,7 +28,7 @@ Partly. Anyone can read these questions and add the words to their profile. Thre
 
 ## Suggest a change
 
-Open an issue for a question that is wrong, missing or weighted badly. Use Discussions for anything broader. Pull requests are welcome for a specific change to a question or the scoring. Each one is reviewed and, if it's merged, credited in the changelog.
+Open an issue for a question that is wrong, missing or weighted badly. Use Discussions for anything broader. Pull requests are welcome for a specific change to a question or the scoring. Each one is reviewed and, if it's merged, credited in the changelog. If you're on the ranking, a merged change also earns contribution points. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 No ranks, scores or names of real people are published here. To ask about your own rank, contact Steven directly.
 

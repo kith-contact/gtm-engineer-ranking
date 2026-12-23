@@ -18,6 +18,8 @@ Critique is the point of publishing this. The most useful kind names one thing, 
 
 Steven reviews every issue and pull request. A merged change goes in [CHANGELOG.md](CHANGELOG.md) with your GitHub name and the reason. Changes to the questions apply at the next full re-rank, and the changelog says when that happens.
 
+If you're on the ranking, a merged pull request that changes a question, the scoring or the method earns 2 contribution points, up to 4 in total. Put your LinkedIn URL in the pull request so they can be matched to your profile. [METHOD.md](METHOD.md#after-the-65-questions) has the full rule.
+
 ## Please don't
 
 - Post anyone's rank, score or profile details without their permission.

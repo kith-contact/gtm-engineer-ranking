@@ -13,7 +13,8 @@ Much of the structure is built on Clay’s [How to hire a GTM engineer](https://
 3. **Average each section.** 54 questions sit in four sections. Each section is the average of its answers, worth up to 25 points.
 4. **Take off penalties.** 6 flags can remove up to 25 points between them. The other 5 flags are recorded and never change the score.
 5. **Scale by current work.** The total is multiplied by a number between 0.5 and 1, set by `builds_now`. Someone who clearly builds GTM systems today keeps the full score. Someone who clearly doesn’t keeps half.
-6. **Add peer points.** Up to 10, for GTM engineers commenting on your posts. Then everyone is sorted.
+6. **Add peer points.** Up to 10, for GTM engineers commenting on your posts.
+7. **Add contribution points.** Up to 4, for merged pull requests that improve this method. Then everyone is sorted.
 
 | Section | Questions | Most one question can add | Median score | What it asks |
 | --- | --- | --- | --- | --- |
@@ -193,6 +194,15 @@ These never change a score. They help match someone to a role.
 - Five or more of those trades marks a comment pod, and that person can’t place above #501.
 - If 40% or more of someone’s peer commenters are coworkers, and there are at least four, they can’t place above #101.
 
+**Contribution points, up to 4.** A merged pull request to this repo earns 2 points, up to 4 in total. A change that makes the method better is public proof of building, the same kind of evidence question 51 looks for.
+
+- It counts only if it changes a question, the scoring or the method, and I merge it. Typo fixes and wording tweaks to the README don't count.
+- A pull request that's still open earns nothing. It counts once it's merged.
+- To claim them, put your LinkedIn URL in the pull request or send it to me, so I can match your GitHub account to your profile. You have to be on the list already, and the points only move you up it.
+- They apply at the next full re-rank, and each one is logged in [CHANGELOG.md](CHANGELOG.md) with your GitHub name.
+
+I decide what gets merged, so I'm also deciding who gets these points. The rules above and the changelog are there so anyone can check how I used that.
+
 **The outbound cap.** Jev answers one more question: have they built anything beyond cold outbound? Below 0.2, they can’t place above #201. That applied to 636 people. I exempted a few by hand because I know their work.
 
 **My own calls.** I reviewed the top of the list and capped how high 22 people could place. I also swapped one pair. Those and the outbound exemptions were the only hand placements when the list was locked on 14 December.
@@ -223,6 +233,7 @@ The PDFs are hosted on thegtme.com, where the guide links to them.
 - **Some questions overlap.** Writing code, Python or JavaScript, and API integrations often rise together, so coders get credit more than once.
 - **Claims aren’t checked.** If a profile says $2M in pipeline, Jev believes it.
 - **Posting helps.** Public proof, sharing workflows, community and peer points all favour people who post.
+- **Contribution points reward people who use GitHub.** A builder who never opens a pull request can't earn them. The cap of 4 keeps that gap small.
 - **The sources lean toward Clay.** Most of the questions come from Clay’s hiring guide and the material it links to. See [Sources](#sources).
 
 ### Finding builders whose work lives inside a company
