@@ -4,6 +4,7 @@ Newest first. Each entry says what changed and why.
 
 | Date | Change | Why |
 | --- | --- | --- |
+| 23 Dec 2026 | Questions 31 to 34 (low-code automation, Clay, Salesforce, HubSpot) now count a no unless the person built something themselves. A tool list, a plan, or using someone else's workflow or table doesn't count. From [@AngeloGTM24](https://github.com/AngeloGTM24) in [#1](https://github.com/kith-contact/gtm-engineer-ranking/pull/1). The published ranking still uses the old wording until the next full re-rank | Someone who only received a workflow's alerts scored 95% on question 31. People who only received the outputs scored 38%, 24% and 52% on questions 32 to 34 |
 | 23 Dec 2026 | METHOD.md gets a guide for finding builders whose work is private, with first-call questions. From [@AngeloGTM24](https://github.com/AngeloGTM24) in [#3](https://github.com/kith-contact/gtm-engineer-ranking/pull/3) | 577 profiles had no role descriptions, and a lot of real building never shows up in public |
 | 23 Dec 2026 | scoring.py reads Jev Playground exports directly and stops on a missing or invalid answer. From [@AngeloGTM24](https://github.com/AngeloGTM24) in [#2](https://github.com/kith-contact/gtm-engineer-ranking/pull/2) | A Jev export scored 0.0 because the script counted every missing answer as 0 |
 | 23 Dec 2026 | Contribution points added: 2 for each merged pull request that changes a question, the scoring or the method, up to 4. They apply from the next full re-rank | A merged fix to this method is public proof of building, and it should count |
