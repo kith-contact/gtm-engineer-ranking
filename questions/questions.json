@@ -377,14 +377,14 @@
       }
     },
     {
-      "id": "modern_tools",
+      "id": "reliability_after_launch",
       "n": 35,
       "section": "technical",
       "type": "noul",
-      "instructions": "Do they use modern GTM tooling such as Clay, n8n or LLM tools in the work itself?",
+      "instructions": "Have they kept GTM automations or integrations running reliably after launch?",
       "criteria": {
-        "true": "Clay, n8n, Make, an LLM API, Claude or ChatGPT in their builds",
-        "false": "Nothing in the profile shows this"
+        "true": "Monitoring failures, alerting, error handling, retries, or diagnosing and fixing a live automation or integration",
+        "false": "No evidence of keeping a system running after launch. Building or launching an automation, or listing the tools used, does not count."
       }
     },
     {
